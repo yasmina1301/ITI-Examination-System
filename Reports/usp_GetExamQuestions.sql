@@ -15,9 +15,6 @@
         Exam ID, Question ID, Question Text,
         Question Type, Question Mark,
         Choice ID, Choice Text.
-
-    Created By   : [Yasmin Sofian]
-    Created Date : 2026-12-24
 ==============================================================*/
 
 USE [ITISystem];
