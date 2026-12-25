@@ -1,7 +1,7 @@
 # ITI Examination System
 
-- **Exam Management:** الـ Stored Procedures الخاصة بإدارة الامتحانات.
-- **Reports:** الـ Stored Procedures الخاصة بالـ Reports.
-- **Tables CRUD:** الـ Stored Procedures الخاصة بعمليات CRUD للجداول.
-- **other:** باقي ملفات SQL والشغل الإضافي.
+- **Exam Management:** Stored Procedures for managing exams.
+- **Reports:** Stored Procedures for generating reports.
+- **Tables CRUD:** Stored Procedures for Create, Read, Update, and Delete operations.
+- **other:** Other SQL files and additional project work.
 
