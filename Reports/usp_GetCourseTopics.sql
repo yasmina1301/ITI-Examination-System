@@ -16,9 +16,6 @@
     Notes        :
         - Topics are retrieved from the Topic table.
         - Each topic is linked to its course through course_id.
-
-    Created By   : [Your Name]
-    Created Date : 2026-12-24
 ==============================================================*/
 
 USE [ITISystem];
