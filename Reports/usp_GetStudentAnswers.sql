@@ -23,8 +23,6 @@
         - Unanswered questions are included.
         - Assumes one attempt per student per exam.
 
-    Created By   : [Yasmin Sofian]
-    Created Date : 2026-12-24
 ==============================================================*/
 
 USE [ITISystem];
