@@ -1,4 +1,4 @@
-```sql
+
 USE [ITISystem];
 GO
 
@@ -76,4 +76,3 @@ BEGIN
         THROW 51002, 'User ID was not found.', 1;
 END;
 GO
-```
