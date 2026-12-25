@@ -1,4 +1,4 @@
-USE [ITI];
+USE [ITISystem];
 GO
 
 CREATE OR ALTER PROCEDURE dbo.usp_ExamAttempt_Select
