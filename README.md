@@ -1,6 +1,6 @@
 # ITI Examination System
 
- ❤️
+
 
 ده Repository شغلنا، هنحط فيه ملفات SQL ونشارك التعديلات مع بعض.
 
@@ -11,4 +11,4 @@
 
 أي تحديث أو تعديل نرفعه هنا عشان كلنا نشتغل على آخر نسخة.
 
-Good luck, Team! ❤️
+Good luck, Team! 
