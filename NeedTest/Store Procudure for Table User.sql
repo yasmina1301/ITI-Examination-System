@@ -1,5 +1,4 @@
-USE [ITI];
-GO
+USE [ITISystem]
 
 -- USER procedures
 CREATE OR ALTER PROCEDURE dbo.usp_User_Select
